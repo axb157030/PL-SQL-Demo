@@ -3,3 +3,5 @@
 .vscode
 *.log
 Thumbs.db
+# Local connection tests
+app-test/
